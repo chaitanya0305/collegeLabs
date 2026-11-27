@@ -1,5 +1,4 @@
-.vscode/*
-.DS_Store
-.DS_Store
-.DS_Store
-.DS_Store
+**/*.class
+**/*.DS_Store
+**/*.exe
+**/*.vscode

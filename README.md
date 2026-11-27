@@ -1,2 +1,3 @@
-# collegeLabs
-A Repo to store Codes done in Labs at TSEC.
+# Hello!
+
+Contains a lot of lab assignments done by me at TSEC.
